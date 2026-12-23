@@ -15,9 +15,9 @@ authors = [
 keywords = ["fastapi", "postgresql", "flutter", "async"]
 
 dependencies = [
-    "fastapi==0.168.0",
-    "starlette==1.10.0",
-    "uvicorn[standard]==0.56.0",
+    "fastapi==0.168.3",
+    "starlette==1.11.2",
+    "uvicorn[standard]==0.58.0",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.4",
     "sqlalchemy==2.1.10",
@@ -27,7 +27,7 @@ dependencies = [
     "psycopg2-binary==2.9.13",
     "mako==1.4.3",
     "pyjwt[crypto]==2.15.1",
-    "python-multipart==0.0.34",
+    "python-multipart==0.0.37",
     "bcrypt==5.1.0",
     "python-dotenv==1.2.4",
     "httpx==0.29.0",
@@ -43,8 +43,8 @@ dev = [
     "pytest-cov==7.1.0",
     "pygments==2.21.0",
     "aiosqlite==0.22.1",
-    "ruff==0.17.7",
-    "mypy==2.4.1",
+    "ruff==0.17.8",
+    "mypy==2.5.0",
     "ipython==9.19.1",
     "black==26.12.0",
     "pre-commit>=4.3.0",
